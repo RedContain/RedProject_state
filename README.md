@@ -13,4 +13,5 @@ STATE — программное обеспечение для централи�
 Версии:
 | Материал | Версия | Дата |Ссылка |
 |:---|:---|:---|:---:|
+| **state - installer** | demo v.1.1 |07.12.2026| [Ссылка на релиз](https://github.com/RedContain/RedProject_state/releases/tag/v1.1.0) |
 | **STATE.exe** | demo v.1.0.0 |05.11.2026| [Ссылка на релиз](https://github.com/RedContain/state-v1.0.1/releases/tag/state_demo) |
